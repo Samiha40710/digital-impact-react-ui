@@ -1,0 +1,94 @@
+.services-section{
+    padding-bottom: 80px;
+}
+
+.services-section h2{
+    color: #000;
+    text-align: center;
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.services-section h2 span{
+    color: #0796d6;
+}
+
+.services-cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.card{
+    border-bottom: 16px solid #0796d6;
+    border-radius: 14px;
+    border-top: 8px solid #0796d6;
+    box-shadow: 2px 2px 8px #0796d6;
+    box-sizing: border-box;
+    opacity: 1;
+    padding: 20px 40px 50px;
+    width: 300px;
+    transition: transform 1s ease;
+}
+
+.card:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.card h3{
+    font-size: 24px;
+}
+
+.card p{
+    line-height: 20pt;
+}
+
+.card p span{
+    color: #0796d6;
+}
+
+.service-text{
+    text-align: center;
+    color: #000;
+    margin-bottom: 40px;
+}
+
+.service-text h1{
+    font-size: 40px;
+    margin-bottom: 0;
+}
+
+.service-text h1 span{
+    color: #0796d6;
+}
+
+.service-text p{
+    margin: 0px;
+}
+
+.service-industries{
+    background-color: #f7f7f7;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 28px;
+    padding: 16px;
+    text-align: center;
+}
+
+.service-industry-img img{
+    background-color: #fff;
+    height: 200px;
+    width: 200px;
+}
+
+.service-industry-img h4{
+    text-transform: uppercase;
+    margin-top: 8px;
+    color: #000;
+}

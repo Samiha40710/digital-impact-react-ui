@@ -1,0 +1,62 @@
+body {
+    margin: 0px;
+    font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #f7f7f7;
+    border-bottom: 16px solid rgb(7, 150, 214);
+    box-shadow: rgb(7, 150, 214) 2px 2px 8px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-family: sans-serif;
+}
+
+.navbar img {
+    width: 150px;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin: 0px;
+    padding: 0px;
+}
+
+.navbar ul li {
+    list-style-type: none;
+    transition: transform 1s ease;
+}
+
+.navbar ul li:hover {
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #0796d6;
+    letter-spacing: 2px;
+    transition: color 1s ease;
+}
+
+.navbar button {
+    padding: 6px 12px;
+    border-radius: 16px;
+    background-color: rgb(7, 150, 214);
+    color: rgb(255, 255, 255);
+    letter-spacing: 2px;
+    border: none;
+    cursor: pointer;
+    transition: transform 1s ease, background-color 1s ease;
+}
+
+.navbar button:hover {
+  transform: scale(1.1);
+  background-color: rgb(7, 150, 214);
+}

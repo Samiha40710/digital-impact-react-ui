@@ -1,0 +1,54 @@
+.home-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    padding-top: 25px;
+}
+
+.home-img img{
+    height: 500px;
+}
+
+.home-text h1{
+    color: #000;
+    font-size: 40px;
+    margin-bottom: 0;
+}
+
+.home-text h1 span{
+    color: #0796d6;
+}
+
+.home-text h2{
+    color: #0796d6;
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.line{
+    height: 2px;
+    margin-bottom: 20px;
+    background-color: #0796d6;
+}
+
+.home-text span{
+    color: #000;
+}
+
+.home-text button{
+    float: right;
+    margin-top: 60px;
+    padding: 6px 12px;
+    border-radius: 16px;
+    background-color: rgb(7, 150, 214);
+    color: rgb(255, 255, 255);
+    letter-spacing: 2px;
+    border: none;
+    cursor: pointer;
+    transition: transform 1s ease, background-color 1s ease;
+}
+
+.home-text button:hover {
+  transform: scale(1.1);
+  background-color: rgb(7, 150, 214);
+}
